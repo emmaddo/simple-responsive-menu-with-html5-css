@@ -1,0 +1,49 @@
+body{
+    height: 100vh;
+}
+
+.menuWrapper{
+    display: flex;
+    flex-direction: column;
+    }
+
+.logoParent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    background-color: blue;
+    }
+
+.menuParent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 5;
+    background-color: red;
+    padding: 15px;
+    }
+
+.responsive-img{
+    margin-top: 5px;
+    height: auto;
+}
+
+h3{
+    color: white;
+    font-size: x-large;
+}
+
+.menu-item1, .menu-item2, .menu-item3, .menu-item4 {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 678px){
+    .menuWrapper, .menuParent{
+        flex-direction: row;
+    }
+}
